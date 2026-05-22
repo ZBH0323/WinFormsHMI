@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="WinFormsHMI.Business/WinFormsHMI.Business.csproj" />
+  <Project Path="WinFormsHMI.Communication/WinFormsHMI.Communication.csproj" />
+  <Project Path="WinFormsHMI.Core/WinFormsHMI.Core.csproj" />
+  <Project Path="WinFormsHMI.DataAccess/WinFormsHMI.DataAccess.csproj" />
+  <Project Path="WinFormsHMI.Tests/WinFormsHMI.Tests.csproj" />
+  <Project Path="WinFormsHMI.UI/WinFormsHMI.UI.csproj" />
+</Solution>
